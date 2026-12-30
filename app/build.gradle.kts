@@ -12,9 +12,8 @@ android {
     // Owner identity for the cluster icon ContentProvider hook (issue #6).
     // A FORK changes ONLY ownerApplicationId below — applicationId and the play-flavor
     // cluster icon authority both follow it automatically.
-    val ownerApplicationId = "space.stephenbrothers.carplay"
-    val gmClusterIconAuthority =
-        "com.google.android.apps.automotive.templates.host.ClusterIconContentProvider"
+    val ownerApplicationId = "io.github.TriBeard.carlinkMain"
+    val gmClusterIconAuthority = "com.google.android.apps.automotive.templates.host.ClusterIconContentProvider"
 
 //###############################################
 //###############################################
