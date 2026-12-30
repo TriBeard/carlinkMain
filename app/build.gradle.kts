@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "space.stephenbrothers.carlink"
+    namespace = "com.carlink"
     compileSdk = 37
 
     // Owner identity for the cluster icon ContentProvider hook (issue #6).
